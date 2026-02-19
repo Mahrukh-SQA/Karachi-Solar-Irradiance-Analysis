@@ -12,3 +12,9 @@ This project analyzes solar irradiance data for Karachi (2016).
 - Python
 - Pandas
 - Matplotlib
+
+- ## Monthly Energy Graph
+![Monthly Graph](hourly energy flux.png)
+
+## Hourly Energy Pattern
+![Hourly Graph](monthly energy trend.png)
