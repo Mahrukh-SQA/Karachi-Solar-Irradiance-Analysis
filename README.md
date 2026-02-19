@@ -2,6 +2,15 @@
 
 This project analyzes solar irradiance data for Karachi (2016).
 
+## Keywords
+renewable energy
+sustainability
+solar energy
+data analysis
+python
+climate change
+energy analysis
+
 ## Features
 - Monthly energy aggregation
 - Daily peak detection
@@ -18,3 +27,4 @@ This project analyzes solar irradiance data for Karachi (2016).
 
 ## Hourly Energy Pattern
 ![Hourly Graph](monthly energy trend.png)
+
